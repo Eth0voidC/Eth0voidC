@@ -5,25 +5,25 @@
 
 ## 💻 Tech Stack:
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cs,java,mysql,css,html,unity,blender" />
+  <img src="https://skillicons.dev/icons?i=c,cs,java,mysql,css,html,unity,blender" alt="Tech Stack Icons" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LibreSprite-7B5EA7?style=for-the-badge&logo=aseprite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/LibreSprite-7B5EA7?style=for-the-badge&logo=aseprite&logoColor=white" alt="LibreSprite" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
 </p>
 
 ---
 
 ## 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Eth0voidC&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Eth0voidC&show_icons=true&theme=tokyonight&hide_border=true" alt="Eth0voidC's GitHub Stats" />
+  
+  <img src="https://streak-stats.demolab.com?user=Eth0voidC&theme=tokyonight&hide_border=true" alt="Eth0voidC's Streak Stats" />
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Eth0voidC&theme=tokyonight&hide_border=true" />
-</p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eth0voidC&layout=compact&theme=tokyonight&hide_border=true" alt="Eth0voidC's Top Languages" />
+</div>
 
 ---
 
