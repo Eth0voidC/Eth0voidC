@@ -1,11 +1,17 @@
-<h1 align="center">𝙅𝙪𝙣𝙞𝙤𝙧 𝙣👀𝙗 𝙙𝙚𝙫 𝙩𝙧𝙮𝙞𝙣𝙜 𝙣𝙤𝙩 𝙩𝙤 𝙗𝙧𝙚𝙖𝙠 𝙚𝙫𝙚𝙧𝙮𝙩𝙝𝙞𝙣𝙜 💀</h1>
+<h1 align="center">Junior n00b dev trying not to break everything 💀</h1>
 
-## 🌐 Socials:
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:romnickjames27@gmail.com)
-
-## 💻 Tech Stack:
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cs,java,mysql,css,html,unity,blender" alt="Tech Stack Icons" />
+  Software Eng in Progress | Game Dev | Pixel Artist
+</p>
+
+---
+
+## 🌐 Socials
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ethvoidc@gmail.com)
+
+## 💻 Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cs,java,js,mysql,html,css,unity,blender&perline=9" alt="Tech Stack Icons" />
 </p>
 
 <p align="center">
@@ -16,13 +22,12 @@
 
 ---
 
-## 📊 GitHub Stats:
+## 📊 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Eth0voidC&show_icons=true&theme=tokyonight&hide_border=true" alt="Eth0voidC's GitHub Stats" />
-  
+  <img src="./profile/stats.svg" alt="Eth0voidC's GitHub Stats" />
+  <img src="./profile/top-langs.svg" alt="Eth0voidC's Top Languages" />
+  <br />
   <img src="https://streak-stats.demolab.com?user=Eth0voidC&theme=tokyonight&hide_border=true" alt="Eth0voidC's Streak Stats" />
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eth0voidC&layout=compact&theme=tokyonight&hide_border=true" alt="Eth0voidC's Top Languages" />
 </div>
 
 ---
